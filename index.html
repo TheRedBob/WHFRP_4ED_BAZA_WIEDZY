@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#17191c">
+    <meta
+      name="description"
+      content="Podręczna, przeszukiwalna baza wiedzy do Warhammer Fantasy Roleplay 4. edycji."
+    >
+    <title>Baza wiedzy — WFRP 4ed</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Baza wiedzy WFRP 4ed — strona główna">
+        <span class="brand-mark" aria-hidden="true">W</span>
+        <span class="brand-copy">
+          <span class="brand-title">Baza wiedzy</span>
+          <span class="brand-subtitle">Warhammer Fantasy Roleplay · 4. edycja</span>
+        </span>
+      </a>
+      <span class="edition-tag">WFRP 4ed</span>
+    </header>
+
+    <main class="app-layout">
+      <aside class="sidebar" aria-label="Nawigacja po bazie wiedzy">
+        <h2 class="sidebar-title">Kategorie</h2>
+        <nav id="dataset-navigation" class="dataset-navigation" aria-label="Listy danych"></nav>
+      </aside>
+
+      <section class="library" aria-labelledby="page-title">
+        <header class="page-heading">
+          <p id="page-category" class="eyebrow">Baza wiedzy</p>
+          <h1 id="page-title">Wybierz listę</h1>
+          <p id="page-description" class="intro-copy">
+            Wybierz kategorię i listę z menu, aby przeglądać dane.
+          </p>
+        </header>
+
+        <div class="toolbar">
+          <label class="search-field" for="search-input">
+            <span class="visually-hidden">Szukaj na wybranej liście</span>
+            <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="10.8" cy="10.8" r="6.8"></circle>
+              <path d="m16 16 5 5"></path>
+            </svg>
+            <input
+              id="search-input"
+              type="search"
+              placeholder="Wybierz listę, aby rozpocząć wyszukiwanie…"
+              autocomplete="off"
+              spellcheck="false"
+              disabled
+            >
+          </label>
+        </div>
+        <div id="filters" class="filters" aria-label="Filtry listy"></div>
+
+        <div class="results-bar">
+          <p id="results-count" class="results-count" aria-live="polite">0 wpisów</p>
+        </div>
+
+        <div class="status-row">
+          <p id="status-message" class="status-message" role="status" aria-live="polite">
+            Wybierz listę z menu po lewej stronie.
+          </p>
+          <button id="retry-button" class="retry-button" type="button" hidden>Spróbuj ponownie</button>
+        </div>
+        <div id="entry-list" class="entry-list" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Podręczna baza do sesji</span>
+      <span>Warhammer Fantasy Roleplay · 4. edycja</span>
+    </footer>
+  </body>
+</html>

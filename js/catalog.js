@@ -1,0 +1,143 @@
+// Każda pozycja odpowiada jednej opublikowanej zakładce arkusza Google Sheets.
+// Wklej osobny link CSV w pole csvUrl każdej listy.
+export const CATALOG = [
+  {
+    category: "Postać",
+    lists: [
+      {
+        id: "umiejetnosci",
+        name: "Umiejętności",
+        csvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vToaPI9QPH7CI5OWRTX4XhZ4j4vaycyYjlTTxZDLwvi-FMW3fcdzYL_nHxjK0DRStY4bhOEBh5d_LFW/pub?gid=830965343&single=true&output=tsv",
+        columns: ["Nazwa", "Cecha", "Typ", "Opis"],
+        filters: ["Cecha", "Typ"],
+      },
+      {
+        id: "talenty",
+        name: "Talenty",
+        csvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vToaPI9QPH7CI5OWRTX4XhZ4j4vaycyYjlTTxZDLwvi-FMW3fcdzYL_nHxjK0DRStY4bhOEBh5d_LFW/pub?gid=0&single=true&output=csv",
+        columns: ["Nazwa", "Maksimum", "Testy", "Opis"],
+        filters: ["Maksimum"],
+      },
+    ],
+  },
+  {
+    category: "Magia",
+    lists: [
+      {
+        id: "czary",
+        name: "Czary",
+        csvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vToaPI9QPH7CI5OWRTX4XhZ4j4vaycyYjlTTxZDLwvi-FMW3fcdzYL_nHxjK0DRStY4bhOEBh5d_LFW/pub?gid=531421502&single=true&output=csv",
+        columns: ["Tradycja", "Nazwa", "PZ", "Zasięg", "Cel", "Czas", "Opis"],
+        filters: ["Tradycja"],
+      },
+    ],
+  },
+  {
+    category: "Religia",
+    lists: [
+      {
+        id: "blogoslawienstwa",
+        name: "Błogosławieństwa",
+        csvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vToaPI9QPH7CI5OWRTX4XhZ4j4vaycyYjlTTxZDLwvi-FMW3fcdzYL_nHxjK0DRStY4bhOEBh5d_LFW/pub?gid=420686144&single=true&output=csv",
+        columns: ["Nazwa", "Zasięg", "Cel", "Czas", "Opis"],
+        filters: ["Cel"],
+      },
+      {
+        id: "cuda",
+        name: "Cuda",
+        csvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vToaPI9QPH7CI5OWRTX4XhZ4j4vaycyYjlTTxZDLwvi-FMW3fcdzYL_nHxjK0DRStY4bhOEBh5d_LFW/pub?gid=1785791816&single=true&output=csv",
+        columns: ["Kult", "Nazwa", "Zasięg", "Cel", "Czas", "Opis", "Rodzaj"],
+        filters: ["Kult", "Rodzaj"],
+      },
+    ],
+  },
+  {
+    category: "Przedmioty",
+    lists: [
+      {
+        id: "bron",
+        section: "Broń",
+        name: "Broń",
+        csvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vToaPI9QPH7CI5OWRTX4XhZ4j4vaycyYjlTTxZDLwvi-FMW3fcdzYL_nHxjK0DRStY4bhOEBh5d_LFW/pub?gid=1930070076&single=true&output=csv",
+        columns: [
+          "Kategoria",
+          "Nazwa",
+          "Cena",
+          "Obc.",
+          "Dostępność",
+          "Długość",
+          "Obrażenia",
+          "Zalety i wady",
+        ],
+        filters: ["Kategoria", "Dostępność"],
+      },
+      {
+        id: "amunicja",
+        section: "Broń",
+        name: "Amunicja",
+        csvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vToaPI9QPH7CI5OWRTX4XhZ4j4vaycyYjlTTxZDLwvi-FMW3fcdzYL_nHxjK0DRStY4bhOEBh5d_LFW/pub?gid=1591124104&single=true&output=csv",
+        columns: [
+          "Kategoria",
+          "Nazwa",
+          "Cena",
+          "Obc.",
+          "Dostępność",
+          "Zasięg",
+          "Obrażenia",
+          "Zalety i wady",
+        ],
+        filters: ["Kategoria", "Dostępność"],
+      },
+      {
+        id: "zalety-wady-broni",
+        section: "Broń",
+        name: "Zalety i wady",
+        csvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vToaPI9QPH7CI5OWRTX4XhZ4j4vaycyYjlTTxZDLwvi-FMW3fcdzYL_nHxjK0DRStY4bhOEBh5d_LFW/pub?gid=1276408254&single=true&output=csv",
+        columns: ["Typ", "Nazwa", "Opis"],
+        filters: ["Typ"],
+      },
+      {
+        id: "pancerz",
+        section: "Pancerz",
+        name: "Pancerz",
+        csvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vToaPI9QPH7CI5OWRTX4XhZ4j4vaycyYjlTTxZDLwvi-FMW3fcdzYL_nHxjK0DRStY4bhOEBh5d_LFW/pub?gid=605922953&single=true&output=csv",
+        columns: [
+          "Kategoria",
+          "Nazwa",
+          "Cena",
+          "Obc.",
+          "Dostępność",
+          "Kara",
+          "Lokacja",
+          "PP",
+          "Zalety i wady",
+        ],
+        filters: ["Kategoria", "Dostępność"],
+      },
+      {
+        id: "zalety-wady-pancerza",
+        section: "Pancerz",
+        name: "Zalety i wady",
+        csvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vToaPI9QPH7CI5OWRTX4XhZ4j4vaycyYjlTTxZDLwvi-FMW3fcdzYL_nHxjK0DRStY4bhOEBh5d_LFW/pub?gid=742365342&single=true&output=csv",
+        columns: ["Typ", "Nazwa", "Opis"],
+        filters: ["Typ"],
+      },
+      {
+        id: "rozne",
+        section: "Różne",
+        name: "Różne",
+        csvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vToaPI9QPH7CI5OWRTX4XhZ4j4vaycyYjlTTxZDLwvi-FMW3fcdzYL_nHxjK0DRStY4bhOEBh5d_LFW/pub?gid=1439853604&single=true&output=csv",
+        columns: ["Kategoria", "Nazwa", "Cena", "Obc.", "Opis", "Dostępność"],
+        filters: ["Kategoria", "Dostępność"],
+      },
+      {
+        id: "zalety-wady",
+        section: "Pozostałe",
+        name: "Zalety i wady",
+        csvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vToaPI9QPH7CI5OWRTX4XhZ4j4vaycyYjlTTxZDLwvi-FMW3fcdzYL_nHxjK0DRStY4bhOEBh5d_LFW/pub?gid=1809094310&single=true&output=csv",
+        columns: ["Typ", "Nazwa", "Opis"],
+        filters: ["Typ"],
+      },
+    ],
+  },
+];
