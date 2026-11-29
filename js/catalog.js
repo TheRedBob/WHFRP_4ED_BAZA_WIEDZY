@@ -2,6 +2,18 @@
 // Wklej osobny link CSV w pole csvUrl każdej listy.
 export const CATALOG = [
   {
+    category: "Narzędzia",
+    lists: [
+      {
+        id: "kalkulator-pd",
+        name: "Kalkulator Rozwoju (PD)",
+        csvUrl: "",
+        columns: [],
+        filters: [],
+      },
+    ],
+  },
+  {
     category: "Postać",
     lists: [
       {
